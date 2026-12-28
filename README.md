@@ -1,5 +1,7 @@
 # Enterprise Network Design
 
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/e9dfeeec-2e86-4b27-abc5-56eafb519e21" />
+
 A multi-VLAN enterprise network built in Cisco Packet Tracer with inter-VLAN routing, HSRP, DHCP, DNS and access control.
 
 ## Topology
