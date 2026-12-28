@@ -4,6 +4,12 @@ A multi-VLAN enterprise network built in Cisco Packet Tracer with inter-VLAN rou
 
 <img width="1409" height="927" alt="1-topology" src="https://github.com/user-attachments/assets/5264b859-bbe5-424f-8dc6-c779592d962c" />
 <img width="871" height="180" alt="2-hsrp-failover" src="https://github.com/user-attachments/assets/0ae68bbf-8027-4ae9-aa52-134db16b8f93" />
+<img width="871" height="161" alt="3-hsrp-recovery" src="https://github.com/user-attachments/assets/94b7a124-5dcd-4728-8e04-4137237d591d" />
+<img width="3375" height="525" alt="4-dhcp" src="https://github.com/user-attachments/assets/99fd2f61-6399-41f7-9ef5-cc035dfb4587" />
+<img width="871" height="781" alt="5-dhcp-pools" src="https://github.com/user-attachments/assets/8e056a6a-c79b-48fa-8e55-1b44cf7e39de" />
+<img width="632" height="581" alt="6-acl-dns" src="https://github.com/user-attachments/assets/01769f21-bcf8-4696-b9ed-8611b19e3304" />
+
+
 
 
 
