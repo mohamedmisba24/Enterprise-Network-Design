@@ -44,18 +44,3 @@ Server1 (DNS): `192.168.30.5`
 2. Wait until the link arrows turn green.
 3. From an HR PC, ping a Finance PC (blocked) and `misba-enterprise.com` (replies).
 
-## Screenshots
-
-### Topology
-![Topology](1-topology.png)
-
-### HSRP failover and recovery
-![Failover](2-hsrp-failover.png)
-![Recovery](3-hsrp-recovery.png)
-
-### DHCP
-![DHCP](4-dhcp.png)
-![DHCP pools](5-dhcp-pools.png)
-
-### Access control and DNS
-![ACL and DNS](6-acl-dns.png)
