@@ -1,4 +1,51 @@
-# Enterprise-Network-Design
-<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/1d8e4107-a86b-40fc-8196-1a2a58b38df9" />
+# Enterprise Network Design
 
-Multi-VLAN enterprise network in Cisco Packet Tracer with inter-VLAN routing, HSRP, DHCP, DNS and access control for HR, IT and Finance.
+A multi-VLAN enterprise network built in Cisco Packet Tracer with inter-VLAN routing, HSRP, DHCP, DNS and access control.
+
+![Network diagram](network-diagram.png)
+
+## Devices
+
+- 2 routers (Cisco 2911): R1 active, R2 standby
+- 2 switches (Cisco 2960)
+- 6 PCs and 1 server
+
+## Addressing
+
+| VLAN | Department | Network | Virtual gateway | R1 | R2 |
+|------|------------|---------|-----------------|----|----|
+| 10 | HR | 192.168.10.0/24 | .1 | .2 | .3 |
+| 20 | IT | 192.168.20.0/24 | .1 | .2 | .3 |
+| 30 | Finance | 192.168.30.0/24 | .1 | .2 | .3 |
+
+Server1 (DNS): `192.168.30.5`
+
+## Features
+
+- **Inter-VLAN routing:** router-on-a-stick using subinterfaces
+- **HSRP:** R2 takes over if R1's link goes down (Packet Tracer does not support VRRP)
+- **DHCP:** both routers hand out addresses from separate ranges
+- **DNS:** `misba-enterprise.com` resolves to Server1
+- **Access control:** HR cannot reach Finance PCs but can still reach Server1
+
+## How to run
+
+1. Open `MA.pkt` in Cisco Packet Tracer 9.0.1 or later.
+2. Wait until the link arrows turn green.
+3. From an HR PC, ping a Finance PC (blocked) and `misba-enterprise.com` (replies).
+
+## Screenshots
+
+### Topology
+![Topology](1-topology.png)
+
+### HSRP failover and recovery
+![Failover](2-hsrp-failover.png)
+![Recovery](3-hsrp-recovery.png)
+
+### DHCP
+![DHCP](4-dhcp.png)
+![DHCP pools](5-dhcp-pools.png)
+
+### Access control and DNS
+![ACL and DNS](6-acl-dns.png)
