@@ -3,7 +3,8 @@
 A multi-VLAN enterprise network built in Cisco Packet Tracer with inter-VLAN routing, HSRP, DHCP, DNS and access control.
 
 <img width="1409" height="927" alt="1-topology" src="https://github.com/user-attachments/assets/5264b859-bbe5-424f-8dc6-c779592d962c" />
-<img width="1409" height="927" alt="1-topology" src="https://github.com/user-attachments/assets/af51a748-ee13-4d85-ae23-b531ff0fa21f" />
+<img width="871" height="180" alt="2-hsrp-failover" src="https://github.com/user-attachments/assets/0ae68bbf-8027-4ae9-aa52-134db16b8f93" />
+
 
 
 
